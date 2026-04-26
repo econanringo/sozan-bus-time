@@ -1,0 +1,2 @@
+﻿feed_publisher_name,feed_publisher_url,feed_contact_url,feed_contact_email,feed_lang,feed_start_date,feed_end_date,feed_version
+宇野自動車株式会社,http://www.unobus.co.jp/,http://www.unobus.co.jp/,sonosujiya@gmail.com,ja,20260424,20270423,2026/04/24 16:02:17 （GTFS出力日時） 付加情報：20260418_2026年04月18日（2026-04-24 15時00分 高野） その筋屋 2.506 ●GTFS-RU 独自ライセンス(https://gtfs-jp.org/GTFS-RUL(ODPT).pdf)【日本バス情報協会の関係者・支持者は利用禁止。GTFSデータリポジトリへのCCライセンスでの登録禁止】 https://gtfs-jp.org/bus/ ※一般のバス利用者への案内利用はバス会社に公開許可を得ましょう。
